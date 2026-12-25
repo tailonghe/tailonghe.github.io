@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "cv/index.html",
+    "href": "cv/index.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "2025 – present\nPostdoctoral associate, Massachusetts Institute of Technology\n\n\n2024 – 2025\nPostdoctoral fellow, Harvard University\n\n\n2023 – present\nSenior Technical Consultant, Geofinancial Analytics\n\n\n2022 – 2024\nPostdoctoral fellow, University of Washington"
+  },
+  {
+    "objectID": "cv/index.html#professional-experience",
+    "href": "cv/index.html#professional-experience",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "2025 – present\nPostdoctoral associate, Massachusetts Institute of Technology\n\n\n2024 – 2025\nPostdoctoral fellow, Harvard University\n\n\n2023 – present\nSenior Technical Consultant, Geofinancial Analytics\n\n\n2022 – 2024\nPostdoctoral fellow, University of Washington"
+  },
+  {
+    "objectID": "cv/index.html#education",
+    "href": "cv/index.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\n\n\n\n\n\n\n2016 – 2022\nPh.D., Atmospheric Physics, University of Toronto\n\n\n2012 – 2016\nH.B.Sc., Physics, University of Toronto"
+  },
+  {
+    "objectID": "cv/index.html#service",
+    "href": "cv/index.html#service",
+    "title": "Curriculum Vitae",
+    "section": "Service",
+    "text": "Service\nJournal review: PNAS, Science Advances, Atmospheric Chemistry and Physics, Geophysical Research Letters, Bulletin of the American Meteorological Society, Journal of Geophysical Research: Atmospheres, One Earth, Geoscientific Model Development, Scientific Reports, Remote Sensing"
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research",
+    "section": "",
+    "text": "I use AI and satellite remote sensing to detect and quantify facility-level emissions of greenhouse gases and air pollutants. My work spans from algorithm development to addressing scientific questions, such as:\n\nWhat is the role of industrial point sources in driving methane’s rise since the 1980s?\nWhat physical and operational factors govern leakage-related methane emissions?\nCan we realize near real-time monitoring of leakages and prevent them using AI-based forecasting systems?\n\nRelated publications: He et al. 2024, PNAS; He et al. 2026, PNAS"
+  },
+  {
+    "objectID": "research/index.html#remote-sensing-of-greenhouse-gas-and-pollutant-point-sources",
+    "href": "research/index.html#remote-sensing-of-greenhouse-gas-and-pollutant-point-sources",
+    "title": "Research",
+    "section": "",
+    "text": "I use AI and satellite remote sensing to detect and quantify facility-level emissions of greenhouse gases and air pollutants. My work spans from algorithm development to addressing scientific questions, such as:\n\nWhat is the role of industrial point sources in driving methane’s rise since the 1980s?\nWhat physical and operational factors govern leakage-related methane emissions?\nCan we realize near real-time monitoring of leakages and prevent them using AI-based forecasting systems?\n\nRelated publications: He et al. 2024, PNAS; He et al. 2026, PNAS"
+  },
+  {
+    "objectID": "research/index.html#inverse-modeling-of-air-quality-and-ghg-emissions",
+    "href": "research/index.html#inverse-modeling-of-air-quality-and-ghg-emissions",
+    "title": "Research",
+    "section": "Inverse modeling of air quality and GHG emissions",
+    "text": "Inverse modeling of air quality and GHG emissions\nI develop inverse modeling frameworks to quantify emissions of greenhouse gases and air pollutants by integrating observations from satellites, ground-based monitoring networks, and other measurement platforms. These methods provide top-down constraints on emissions and improve our understanding of their sources, variability, and impacts on atmospheric composition and air quality.\nRelated publications: He et al. 2022b, ACP; He and Dadheech et al. 2025a, GMD; Dadheech and He et al. 2025b, ACP"
+  },
+  {
+    "objectID": "research/index.html#ai-emulators-for-surrogate-modeling",
+    "href": "research/index.html#ai-emulators-for-surrogate-modeling",
+    "title": "Research",
+    "section": "AI emulators for surrogate modeling",
+    "text": "AI emulators for surrogate modeling\nTransport and chemical modules are major computational bottlenecks in atmospheric chemistry models. I develop AI emulators as fast and accurate surrogates for these modules, with a focus on accelerating simulations of atmospheric chemistry relevant to air quality. These approaches enable substantial gains in computational efficiency while allowing models to run at higher spatial resolution or with expanded chemical complexity.\nRelated publications: He et al. 2022a, JGR: Atmospheres; Han and He et al. 2022, GMD; Han and He et al. 2023, GRL"
+  },
+  {
+    "objectID": "research/index.html#ai-applications-for-earth-science",
+    "href": "research/index.html#ai-applications-for-earth-science",
+    "title": "Research",
+    "section": "AI applications for Earth science",
+    "text": "AI applications for Earth science\nI am broadly interested in applying AI/ML to Earth system science, particularly in problems where physical constraints and data-driven approaches can be combined.\nRelated publications: Zemskova et al. 2022, Nature Communications"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Tai-Long He",
+    "section": "",
+    "text": "Email\n  \n  \n      Google Scholar\n  \n  \n      ORCID\n  \n  \n    \n     GitHub\n  \n\n  \n  \nI am an atmospheric scientist and a Michael Hammer Fellow at Massachusetts Institute of Technology. My research interests focus on:\n\nWhere, when, and how air pollutants and greenhouse gases are emitted into the atmosphere\nThe impact of these emissions on atmospheric chemistry and the climate system\nThe variations in emissions and the underlying reasons for their occurrence\n\nI use observational data, physics-based models, and machine learning in my studies. Current research themes include the following:\n\nDetection of point sources of air pollutants and greenhouse gases from space-based and aircraft observations\nDevelopment of efficient high-resolution inverse modelling of emissions"
+  },
+  {
+    "objectID": "index.html#recent-work",
+    "href": "index.html#recent-work",
+    "title": "Tai-Long He",
+    "section": "Recent work",
+    "text": "Recent work\n\n\n\nCoordinated satellite, aircraft, and ground-based observations of a large transient methane release\nPNAS, 2026\nPreprint · MIT AeroAstro news"
+  },
+  {
+    "objectID": "index.html#selected-publications",
+    "href": "index.html#selected-publications",
+    "title": "Tai-Long He",
+    "section": "Selected publications",
+    "text": "Selected publications\n\n\n\n\n2026\n\n\n2026\n\n\n\nCoordinated satellite, aircraft, and ground-based observations of a large transient methane release\n\n\nT.-L. He, D. J. Varon, S. Kondragunta, X. Ren, M. Cohen, B. J. Carroll, N. Malarich, J. Peischl, T. A. de Jong, J. Gerritsen, J. D. Maasakkers, D. H. Cusworth, R. Duren, S. Brown, C. Warneke, C. Sweeney, P. Stratton, A. Brewer, S. Baidar, E. Levin\n\n\nPNAS, 123(36), e2603595123\n\n\nMedia: MIT AeroAstro\n\n\nPreprint\n\n\n\n\n\n2024\n\n\n2024\n\n\n\nIncreased methane emissions from oil and gas following the Soviet Union’s collapse\n\n\nT.-L. He, R. J. Boyd, D. J. Varon, A. J. Turner\n\n\nPNAS, 121(12), e2314600121\n\n\nMedia: UW News, EurekAlert!, ScienceDaily, Phys.org\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nChallenges and opportunities offered by geostationary space observations for air quality characterization and forecasts\n\n\nT.-L. He#, G.-M. Oomen#, W. Tang, I. Bouarar, K. Chance, C. Clerbaux, D. P. Edwards, H. Eskes, B. Gaubert, C. Granier, M. Guevara, D. J. Jacob, J. Kaiser, J. Kim, S. Kondragunta, X. Liu, K. Miyazaki, E. A. Marais, R. Park, V.-H. Peuch, G. Pfister, A. Richter, T. Stavrakou, R. M. Suleiman, A. J. Turner, B. Veihelmann, Z.-C. Zeng, G. P. Brasseur\n\n\nBulletin of the American Meteorological Society\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nHigh-resolution greenhouse gas flux inversions using a machine learning surrogate model for atmospheric transport\n\n\nN. Dadheech#, T.-L. He#, A. J. Turner\n\n\nAtmospheric Chemistry and Physics\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nFootNet v1.0: Development of a machine learning emulator of atmospheric transport\n\n\nT.-L. He#, N. Dadheech#, T. M. Thompson, A. J. Turner\n\n\nGeoscientific Model Development\n\n\n\n\nNo matching items\n\n# Equal contribution. All publications"
+  },
+  {
+    "objectID": "publications/index.html",
+    "href": "publications/index.html",
+    "title": "Publications",
+    "section": "",
+    "text": "# Equal contribution. Also on Google Scholar."
+  },
+  {
+    "objectID": "publications/index.html#under-review-in-preparation",
+    "href": "publications/index.html#under-review-in-preparation",
+    "title": "Publications",
+    "section": "Under review / in preparation",
+    "text": "Under review / in preparation\n\nT.-L. He, et al. The GEO-Ring for monitoring global extreme methane releases. In preparation.\nZ. Chen#, Z. Tang#, Z. Jiang, Z. Zang, X. Chen, T.-L. He, P. Fu, Y. Shen. How Observational Constraints Shape Inferred Daily Seamless NOx Emissions over China: A Deep Learning Study, 2019–2024. In preparation.\nC. Niu, T.-L. He, N. Dadheech, M. Li, X. Wang, Y. Zhang. STRIDE: A Physics-Guided Deep-Learning Emulator of STILT Source–Receptor Footprints for Regional N2O Source–Receptor Modeling. EGUsphere preprint, 2026. Under review for Geoscientific Model Development.\nH. Zhou, T.-L. He, Z. Chen, Z. Jiang, Y. Shen. Attribution of Arctic Ozone Depletion to Meteorological Drivers: An Explainable Deep Learning Approach, 1980–2024. Under review.\n\n\n\n\n\n\n2026\n\n\n2026\n\n\n\nPotential of deep learning in inference of atmospheric pollutant emissions\n\n\nL. Sun, Z. Jiang, Z. Chen, W. Han, M. Wang, X. Chen, T.-L. He, Y. Shen\n\n\nAtmospheric Environment\n\n\n\n\n\n2026\n\n\n2026\n\n\n\nCoordinated satellite, aircraft, and ground-based observations of a large transient methane release\n\n\nT.-L. He, D. J. Varon, S. Kondragunta, X. Ren, M. Cohen, B. J. Carroll, N. Malarich, J. Peischl, T. A. de Jong, J. Gerritsen, J. D. Maasakkers, D. H. Cusworth, R. Duren, S. Brown, C. Warneke, C. Sweeney, P. Stratton, A. Brewer, S. Baidar, E. Levin\n\n\nPNAS, 123(36), e2603595123\n\n\nMedia: MIT AeroAstro\n\n\nPreprint\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nQuantifying and correcting systematic discrepancies in the comparison between surface CO observations and simulations\n\n\nC. Fang, Z. Jiang, M. Wang, X. Chen, W. Han, T.-L. He, Y. Shen\n\n\nAtmospheric Environment\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nSatellite Insights into methane Super-Emitters: Regional emissions and yearly growth on Turkmenistan’s west coast\n\n\nZ. He, F. Gong, M. Liang, L. Gao, C. Zhou, T.-L. He, Z.-C. Zeng\n\n\nInternational Journal of Applied Earth Observation and Geoinformation\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nSatellite-based emission inversion for air pollutants and greenhouse gases\n\n\nZ. Jiang, J. Lin, T.-L. He, F. Jiang, J. Jin, K. Qin, L. Shen, P. Yang, Z. Zang, L. Zhang, Y. Zhang, B. Zheng, H. Zhong, L. Zhu\n\n\nJournal of Meteorological Research\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nDaily seamless dataset of surface formaldehyde concentrations in China in 2019-2022 constrained with TROPOMI and GEOS-Chem\n\n\nM. Wang, Z. Jiang, X. Chen, W. Han, L. Zhu, T.-L. He, Y. Shen\n\n\nAtmospheric Environment\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nChallenges and opportunities offered by geostationary space observations for air quality characterization and forecasts\n\n\nT.-L. He#, G.-M. Oomen#, W. Tang, I. Bouarar, K. Chance, C. Clerbaux, D. P. Edwards, H. Eskes, B. Gaubert, C. Granier, M. Guevara, D. J. Jacob, J. Kaiser, J. Kim, S. Kondragunta, X. Liu, K. Miyazaki, E. A. Marais, R. Park, V.-H. Peuch, G. Pfister, A. Richter, T. Stavrakou, R. M. Suleiman, A. J. Turner, B. Veihelmann, Z.-C. Zeng, G. P. Brasseur\n\n\nBulletin of the American Meteorological Society\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nHigh-resolution greenhouse gas flux inversions using a machine learning surrogate model for atmospheric transport\n\n\nN. Dadheech#, T.-L. He#, A. J. Turner\n\n\nAtmospheric Chemistry and Physics\n\n\n\n\n\n2025\n\n\n2025\n\n\n\nFootNet v1.0: Development of a machine learning emulator of atmospheric transport\n\n\nT.-L. He#, N. Dadheech#, T. M. Thompson, A. J. Turner\n\n\nGeoscientific Model Development\n\n\n\n\n\n2024\n\n\n2024\n\n\n\nIncreased methane emissions from oil and gas following the Soviet Union’s collapse\n\n\nT.-L. He, R. J. Boyd, D. J. Varon, A. J. Turner\n\n\nPNAS, 121(12), e2314600121\n\n\nMedia: UW News, EurekAlert!, ScienceDaily, Phys.org\n\n\n\n\n\n2024\n\n\n2024\n\n\n\nMeteorological and anthropogenic drivers of surface ozone change in the North China Plain in 2015-2021\n\n\nM. Wang, X. Chen, T.-L. He, D. B. A. Jones, J. Liu, Y. Shen\n\n\nScience of the Total Environment\n\n\n\n\n\n2023\n\n\n2023\n\n\n\nThe capability of deep learning model to predict ozone across continents in China, the United States and Europe\n\n\nW. Han#, T.-L. He#, R. Zhu, D. B. A. Jones, K. Miyazaki, Z. Jiang\n\n\nGeophysical Research Letters\n\n\n\n\n\n2023\n\n\n2023\n\n\n\nData- and model-based urban O3 responses to NOx changes in China and the United States\n\n\nX. Chen, M. Wang, T.-L. He, Z. Jiang, Y. Zhang, L. Zhou, J. Liu, H. Liao, H. Worden, D. B. A. Jones, D. Chen, Q. Tan, Y. Shen\n\n\nJournal of Geophysical Research: Atmospheres\n\n\n\n\n\n2022\n\n\n2022\n\n\n\nA deep-learning estimate of the decadal trends in the Southern Ocean carbon storage\n\n\nV. E. Zemskova, T.-L. He, Z. Wan, N. Grisouard\n\n\nNature Communications, 13, 4056\n\n\nPreprint · GitHub\n\n\n\n\n\n2022\n\n\n2022\n\n\n\nInverse modeling of Chinese NOx emissions using deep learning: Integrating in situ observations with a satellite-based chemical reanalysis\n\n\nT.-L. He, D. B. A. Jones, K. Miyazaki, K. W. Bowman, Z. Jiang, X. Chen, R. Li, Y. Zhang\n\n\nAtmospheric Chemistry and Physics\n\n\n\n\n\n2022\n\n\n2022\n\n\n\nA comparative analysis for deep learning and Kalman Filter to predict CO in China\n\n\nW. Han#, T.-L. He#, Z. Tang, M. Wang, D. B. A. Jones, Z. Jiang\n\n\nGeoscientific Model Development\n\n\n\n\n\n2022\n\n\n2022\n\n\n\nDeep learning to evaluate US NOx emissions using surface ozone predictions\n\n\nT.-L. He, D. B. A. Jones, B. Huang, Y. Liu, K. Miyazaki, Z. Jiang, E. C. White, H. M. Worden, J. R. Worden\n\n\nJournal of Geophysical Research: Atmospheres\n\n\nPreprint: arXiv, ESSOAr\n\n\n\n\n\n2020\n\n\n2020\n\n\n\nThe Environment and Climate Change Canada Carbon Assimilation System (EC-CAS v1.0): demonstration with simulated CO observations\n\n\nV. Khade, S. M. Polavarapu, M. Neish, P. L. Houtekamer, D. B. A. Jones, S.-J. Baek, T.-L. He, S. Gravel\n\n\nGeoscientific Model Development\n\n\n\n\n\n2019\n\n\n2019\n\n\n\nEvaluation of MOPITT Version 7 joint TIR–NIR XCO retrievals with TCCON\n\n\nJ. K. Hedelius, T.-L. He, D. B. A. Jones, B. C. Baier, R. R. Buchholz, M. De Mazière, N. M. Deutscher, M. K. Dubey, D. G. Feist, D. W. T. Griffith, F. Hase, L. T. Iraci, P. Jeseck, M. Kiel, R. Kivi, C. Liu, I. Morino, J. Notholt, Y.-S. Oh, H. Ohyama, D. F. Pollard, M. Rettinger, S. Roche, C. M. Roehl, M. Schneider, K. Shiomi, K. Strong, R. Sussmann, C. Sweeney, Y. Té, O. Uchino, V. A. Velazco, W. Wang, T. Warneke, P. O. Wennberg, H. M. Worden, D. Wunch\n\n\nAtmospheric Measurement Techniques, 12, 5547–5572\n\n\n\n\nNo matching items"
+  }
+]

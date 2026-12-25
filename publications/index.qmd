@@ -1,0 +1,25 @@
+---
+title: "Publications"
+listing:
+  id: pubs
+  contents: publications.yml
+  type: custom
+  template: ../pub-listing.ejs
+  sort: false
+  page-size: 200
+  categories: true
+---
+
+[^#^ Equal contribution. Also on [Google Scholar](https://scholar.google.com/citations?user=rfFLRuQAAAAJ&hl=en).]{.muted}
+
+## Under review / in preparation
+
+- **T.-L. He**, et al. The GEO-Ring for monitoring global extreme methane releases. In preparation.
+- Z. Chen^#^, Z. Tang^#^, Z. Jiang, Z. Zang, X. Chen, **T.-L. He**, P. Fu, Y. Shen. How Observational Constraints Shape Inferred Daily Seamless NO~x~ Emissions over China: A Deep Learning Study, 2019–2024. In preparation.
+- C. Niu, **T.-L. He**, N. Dadheech, M. Li, X. Wang, Y. Zhang. [STRIDE: A Physics-Guided Deep-Learning Emulator of STILT Source–Receptor Footprints for Regional N~2~O Source–Receptor Modeling](https://doi.org/10.5194/egusphere-2026-6897). *EGUsphere* preprint, 2026. Under review for *Geoscientific Model Development*.
+- H. Zhou, **T.-L. He**, Z. Chen, Z. Jiang, Y. Shen. Attribution of Arctic Ozone Depletion to Meteorological Drivers: An Explainable Deep Learning Approach, 1980–2024. Under review.
+
+::::: {.by-year}
+::: {#pubs}
+:::
+:::::

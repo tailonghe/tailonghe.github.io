@@ -1,0 +1,180 @@
+- title: "Potential of deep learning in inference of atmospheric pollutant emissions"
+  authors: "L. Sun, Z. Jiang, Z. Chen, W. Han, M. Wang, X. Chen, **T.-L. He**, Y. Shen"
+  year: 2026
+  journal: "Atmospheric Environment"
+  link: "https://www.sciencedirect.com/science/article/pii/S1352231026002360?via%3Dihub"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Machine learning"]
+
+- title: "Coordinated satellite, aircraft, and ground-based observations of a large transient methane release"
+  authors: "**T.-L. He**, D. J. Varon, S. Kondragunta, X. Ren, M. Cohen, B. J. Carroll, N. Malarich, J. Peischl, T. A. de Jong, J. Gerritsen, J. D. Maasakkers, D. H. Cusworth, R. Duren, S. Brown, C. Warneke, C. Sweeney, P. Stratton, A. Brewer, S. Baidar, E. Levin"
+  year: 2026
+  journal: "PNAS"
+  ref: "123(36), e2603595123"
+  link: "https://www.pnas.org/doi/10.1073/pnas.2603595123"
+  extra: "[Preprint](https://eartharxiv.org/repository/view/11628/)"
+  media: "**Media: [MIT AeroAstro](https://aeroastro.mit.edu/news-impact/coordinated-satellite-aircraft-and-ground-based-observations-of-a-large-transient-methane-release/)**"
+  selected: "yes"
+  rank: 1
+  categories: ["Methane", "Satellite"]
+
+- title: "Quantifying and correcting systematic discrepancies in the comparison between surface CO observations and simulations"
+  authors: "C. Fang, Z. Jiang, M. Wang, X. Chen, W. Han, **T.-L. He**, Y. Shen"
+  year: 2025
+  journal: "Atmospheric Environment"
+  link: "https://www.sciencedirect.com/science/article/abs/pii/S1352231025007447"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality"]
+
+- title: "Satellite Insights into methane Super-Emitters: Regional emissions and yearly growth on Turkmenistan’s west coast"
+  authors: "Z. He, F. Gong, M. Liang, L. Gao, C. Zhou, **T.-L. He**, Z.-C. Zeng"
+  year: 2025
+  journal: "International Journal of Applied Earth Observation and Geoinformation"
+  link: "https://www.sciencedirect.com/science/article/pii/S1569843225006223"
+  selected: "no"
+  rank: 99
+  categories: ["Methane", "Satellite"]
+
+- title: "Satellite-based emission inversion for air pollutants and greenhouse gases"
+  authors: "Z. Jiang, J. Lin, **T.-L. He**, F. Jiang, J. Jin, K. Qin, L. Shen, P. Yang, Z. Zang, L. Zhang, Y. Zhang, B. Zheng, H. Zhong, L. Zhu"
+  year: 2025
+  journal: "Journal of Meteorological Research"
+  link: "http://jmr.cmsjournal.net/en/article/doi/10.1007/s13351-025-4914-7"
+  selected: "no"
+  rank: 99
+  categories: ["Satellite", "Inverse modeling"]
+
+- title: "Daily seamless dataset of surface formaldehyde concentrations in China in 2019-2022 constrained with TROPOMI and GEOS-Chem"
+  authors: "M. Wang, Z. Jiang, X. Chen, W. Han, L. Zhu, **T.-L. He**, Y. Shen"
+  year: 2025
+  journal: "Atmospheric Environment"
+  link: "https://www.sciencedirect.com/science/article/abs/pii/S1352231025005217"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Satellite"]
+
+- title: "Challenges and opportunities offered by geostationary space observations for air quality characterization and forecasts"
+  authors: "**T.-L. He**^#^, G.-M. Oomen^#^, W. Tang, I. Bouarar, K. Chance, C. Clerbaux, D. P. Edwards, H. Eskes, B. Gaubert, C. Granier, M. Guevara, D. J. Jacob, J. Kaiser, J. Kim, S. Kondragunta, X. Liu, K. Miyazaki, E. A. Marais, R. Park, V.-H. Peuch, G. Pfister, A. Richter, T. Stavrakou, R. M. Suleiman, A. J. Turner, B. Veihelmann, Z.-C. Zeng, G. P. Brasseur"
+  year: 2025
+  journal: "Bulletin of the American Meteorological Society"
+  link: "https://journals.ametsoc.org/view/journals/bams/aop/BAMS-D-23-0145.1/BAMS-D-23-0145.1.xml"
+  selected: "yes"
+  rank: 3
+  categories: ["Air quality", "Satellite"]
+
+- title: "High-resolution greenhouse gas flux inversions using a machine learning surrogate model for atmospheric transport"
+  authors: "N. Dadheech^#^, **T.-L. He**^#^, A. J. Turner"
+  year: 2025
+  journal: "Atmospheric Chemistry and Physics"
+  link: "https://acp.copernicus.org/articles/25/5159/2025/"
+  selected: "yes"
+  rank: 4
+  categories: ["Inverse modeling", "Machine learning"]
+
+- title: "FootNet v1.0: Development of a machine learning emulator of atmospheric transport"
+  authors: "**T.-L. He**^#^, N. Dadheech^#^, T. M. Thompson, A. J. Turner"
+  year: 2025
+  journal: "Geoscientific Model Development"
+  link: "https://gmd.copernicus.org/articles/18/1661/2025/"
+  selected: "yes"
+  rank: 5
+  categories: ["Inverse modeling", "Machine learning"]
+
+- title: "Increased methane emissions from oil and gas following the Soviet Union’s collapse"
+  authors: "**T.-L. He**, R. J. Boyd, D. J. Varon, A. J. Turner"
+  year: 2024
+  journal: "PNAS"
+  ref: "121(12), e2314600121"
+  link: "https://www.pnas.org/doi/10.1073/pnas.2314600121"
+  extra: "**Media: [UW News](https://www.washington.edu/news/2024/03/12/ai-analysis-of-historical-satellite-images-show-ussr-collapse-in-1990s-increased-methane-emissions-despite-lower-oil-and-gas-production/), [EurekAlert!](https://www.eurekalert.org/news-releases/1037434), [ScienceDaily](https://www.sciencedaily.com/releases/2024/03/240312221011.htm), [Phys.org](https://phys.org/news/2024-03-ai-analysis-satellite-images-1990s.html)**"
+  selected: "yes"
+  rank: 2
+  categories: ["Methane", "Satellite", "Machine learning"]
+
+- title: "Meteorological and anthropogenic drivers of surface ozone change in the North China Plain in 2015-2021"
+  authors: "M. Wang, X. Chen, **T.-L. He**, D. B. A. Jones, J. Liu, Y. Shen"
+  year: 2024
+  journal: "Science of the Total Environment"
+  link: "https://doi.org/10.1016/j.scitotenv.2023.167763"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality"]
+
+- title: "The capability of deep learning model to predict ozone across continents in China, the United States and Europe"
+  authors: "W. Han^#^, **T.-L. He**^#^, R. Zhu, D. B. A. Jones, K. Miyazaki, Z. Jiang"
+  year: 2023
+  journal: "Geophysical Research Letters"
+  link: "https://doi.org/10.1029/2023GL104928"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Machine learning"]
+
+- title: "Data- and model-based urban O~3~ responses to NO~x~ changes in China and the United States"
+  authors: "X. Chen, M. Wang, **T.-L. He**, Z. Jiang, Y. Zhang, L. Zhou, J. Liu, H. Liao, H. Worden, D. B. A. Jones, D. Chen, Q. Tan, Y. Shen"
+  year: 2023
+  journal: "Journal of Geophysical Research: Atmospheres"
+  link: "https://doi.org/10.1029/2022JD038228"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality"]
+
+- title: "A deep-learning estimate of the decadal trends in the Southern Ocean carbon storage"
+  authors: "V. E. Zemskova, **T.-L. He**, Z. Wan, N. Grisouard"
+  year: 2022
+  journal: "Nature Communications"
+  ref: "13, 4056"
+  link: "https://www.nature.com/articles/s41467-022-31560-5"
+  extra: "[Preprint](https://doi.org/10.31223/X52603) · [GitHub](https://github.com/tailonghe/Southern_Ocean_Carbon)"
+  selected: "no"
+  rank: 99
+  categories: ["Ocean carbon", "Machine learning"]
+
+- title: "Inverse modeling of Chinese NO~x~ emissions using deep learning: Integrating in situ observations with a satellite-based chemical reanalysis"
+  authors: "**T.-L. He**, D. B. A. Jones, K. Miyazaki, K. W. Bowman, Z. Jiang, X. Chen, R. Li, Y. Zhang"
+  year: 2022
+  journal: "Atmospheric Chemistry and Physics"
+  link: "https://acp.copernicus.org/articles/22/14059/2022/acp-22-14059-2022.html"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Inverse modeling", "Machine learning"]
+
+- title: "A comparative analysis for deep learning and Kalman Filter to predict CO in China"
+  authors: "W. Han^#^, **T.-L. He**^#^, Z. Tang, M. Wang, D. B. A. Jones, Z. Jiang"
+  year: 2022
+  journal: "Geoscientific Model Development"
+  link: "https://gmd.copernicus.org/preprints/gmd-2021-420/"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Machine learning"]
+
+- title: "Deep learning to evaluate US NO~x~ emissions using surface ozone predictions"
+  authors: "**T.-L. He**, D. B. A. Jones, B. Huang, Y. Liu, K. Miyazaki, Z. Jiang, E. C. White, H. M. Worden, J. R. Worden"
+  year: 2022
+  journal: "Journal of Geophysical Research: Atmospheres"
+  link: "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JD035597"
+  extra: "Preprint: [arXiv](https://arxiv.org/abs/1908.05841), [ESSOAr](https://www.essoar.org/doi/abs/10.1002/essoar.10507761.1)"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Machine learning"]
+
+- title: "The Environment and Climate Change Canada Carbon Assimilation System (EC-CAS v1.0): demonstration with simulated CO observations"
+  authors: "V. Khade, S. M. Polavarapu, M. Neish, P. L. Houtekamer, D. B. A. Jones, S.-J. Baek, **T.-L. He**, S. Gravel"
+  year: 2020
+  journal: "Geoscientific Model Development"
+  link: "https://gmd.copernicus.org/preprints/gmd-2020-219/"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Inverse modeling"]
+
+- title: "Evaluation of MOPITT Version 7 joint TIR–NIR XCO retrievals with TCCON"
+  authors: "J. K. Hedelius, **T.-L. He**, D. B. A. Jones, B. C. Baier, R. R. Buchholz, M. De Mazière, N. M. Deutscher, M. K. Dubey, D. G. Feist, D. W. T. Griffith, F. Hase, L. T. Iraci, P. Jeseck, M. Kiel, R. Kivi, C. Liu, I. Morino, J. Notholt, Y.-S. Oh, H. Ohyama, D. F. Pollard, M. Rettinger, S. Roche, C. M. Roehl, M. Schneider, K. Shiomi, K. Strong, R. Sussmann, C. Sweeney, Y. Té, O. Uchino, V. A. Velazco, W. Wang, T. Warneke, P. O. Wennberg, H. M. Worden, D. Wunch"
+  year: 2019
+  journal: "Atmospheric Measurement Techniques"
+  ref: "12, 5547–5572"
+  link: "https://doi.org/10.5194/amt-12-5547-2019"
+  selected: "no"
+  rank: 99
+  categories: ["Air quality", "Satellite"]
+

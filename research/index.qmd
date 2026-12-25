@@ -1,0 +1,57 @@
+---
+title: "Research"
+---
+
+::::: {.theme}
+:::: {.theme-text}
+## Remote sensing of greenhouse gas and pollutant point sources
+
+I use AI and satellite remote sensing to detect and quantify facility-level emissions of greenhouse gases and air pollutants. My work spans from algorithm development to addressing scientific questions, such as:
+
+- What is the role of industrial point sources in driving methane's rise since the 1980s?
+- What physical and operational factors govern leakage-related methane emissions?
+- Can we realize near real-time monitoring of leakages and prevent them using AI-based forecasting systems?
+
+**Related publications:** [He et al. 2024, PNAS](https://www.pnas.org/doi/10.1073/pnas.2314600121); [He et al. 2026, PNAS](https://www.pnas.org/doi/10.1073/pnas.2603595123)
+
+![](../images/vlmr_movie.gif){fig-alt="Animation of the methane release observed from satellite"}
+::::
+
+:::: {}
+![](../images/vlmr_overview.jpg){fig-alt="Satellites, aircraft and a mobile lab observing methane released from a pipeline"}
+::::
+:::::
+
+::::: {.theme}
+:::: {.theme-text}
+## Inverse modeling of air quality and GHG emissions
+
+I develop inverse modeling frameworks to quantify emissions of greenhouse gases and air pollutants by integrating observations from satellites, ground-based monitoring networks, and other measurement platforms. These methods provide top-down constraints on emissions and improve our understanding of their sources, variability, and impacts on atmospheric composition and air quality.
+
+**Related publications:** [He et al. 2022b, ACP](https://acp.copernicus.org/articles/22/14059/2022/acp-22-14059-2022.html); [He and Dadheech et al. 2025a, GMD](https://gmd.copernicus.org/articles/18/1661/2025/); [Dadheech and He et al. 2025b, ACP](https://acp.copernicus.org/articles/25/5159/2025/)
+::::
+
+:::: {.tall}
+![](../images/footnet_examples.png){fig-alt="Atmospheric footprints: truth compared with FootNet predictions"}
+::::
+:::::
+
+::::: {.theme .text-only}
+:::: {}
+## AI emulators for surrogate modeling
+
+Transport and chemical modules are major computational bottlenecks in atmospheric chemistry models. I develop AI emulators as fast and accurate surrogates for these modules, with a focus on accelerating simulations of atmospheric chemistry relevant to air quality. These approaches enable substantial gains in computational efficiency while allowing models to run at higher spatial resolution or with expanded chemical complexity.
+
+**Related publications:** [He et al. 2022a, JGR: Atmospheres](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2021JD035597); [Han and He et al. 2022, GMD](https://gmd.copernicus.org/preprints/gmd-2021-420/); [Han and He et al. 2023, GRL](https://doi.org/10.1029/2023GL104928)
+::::
+:::::
+
+::::: {.theme .text-only}
+:::: {}
+## AI applications for Earth science
+
+I am broadly interested in applying AI/ML to Earth system science, particularly in problems where physical constraints and data-driven approaches can be combined.
+
+**Related publications:** [Zemskova et al. 2022, Nature Communications](https://www.nature.com/articles/s41467-022-31560-5)
+::::
+:::::

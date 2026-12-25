@@ -1,0 +1,30 @@
+---
+title: "Curriculum Vitae"
+page-layout: article
+aliases:
+  - /education/
+---
+
+## Professional experience
+
+| | |
+|:---|:---|
+| 2025 – present | Postdoctoral associate, Massachusetts Institute of Technology |
+| 2024 – 2025 | Postdoctoral fellow, Harvard University |
+| 2023 – present | Senior Technical Consultant, Geofinancial Analytics |
+| 2022 – 2024 | Postdoctoral fellow, University of Washington |
+
+: {tbl-colwidths="[22,78]"}
+
+## Education
+
+| | |
+|:---|:---|
+| 2016 – 2022 | Ph.D., Atmospheric Physics, University of Toronto |
+| 2012 – 2016 | H.B.Sc., Physics, University of Toronto |
+
+: {tbl-colwidths="[22,78]"}
+
+## Service
+
+Journal review: PNAS, Science Advances, Atmospheric Chemistry and Physics, Geophysical Research Letters, Bulletin of the American Meteorological Society, Journal of Geophysical Research: Atmospheres, One Earth, Geoscientific Model Development, Scientific Reports, Remote Sensing

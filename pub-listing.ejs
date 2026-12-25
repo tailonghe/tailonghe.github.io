@@ -1,0 +1,15 @@
+<div class="pub-listing list">
+<% for (const item of items) { %>
+<div class="pub-item y<%= item.year %>" <%= metadataAttrs(item) %>>
+<div class="year-head" role="heading" aria-level="2"><%= item.year %></div>
+<div class="pub-year"><%= item.year %></div>
+<div class="pub-body">
+<p><a class="pub-title listing-title" href="<%- item.link %>"><%- item.title %></a></p>
+<p class="pub-authors"><%- item.authors %></p>
+<p><em><%- item.journal %></em><% if (item.ref) { %>, <%- item.ref %><% } %></p>
+<% if (item.media) { %><p class="pub-extra"><%- item.media %></p><% } %>
+<% if (item.extra) { %><p class="pub-extra"><%- item.extra %></p><% } %>
+</div>
+</div>
+<% } %>
+</div>

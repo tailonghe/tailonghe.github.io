@@ -1,0 +1,65 @@
+---
+title: "Tai-Long He"
+image: images/profile.jpg
+about:
+  id: hero
+  template: trestles
+  image-shape: rounded
+  image-width: 15em
+  image-alt: "Portrait of Tai-Long He"
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:tlhe@mit.edu
+    - text: "{{< ai google-scholar >}} Google Scholar"
+      href: https://scholar.google.com/citations?user=rfFLRuQAAAAJ&hl=en
+    - text: "{{< ai orcid >}} ORCID"
+      href: https://orcid.org/0000-0002-7734-0076
+    - icon: github
+      text: GitHub
+      href: https://github.com/tailonghe
+listing:
+  id: selected
+  contents: publications/publications.yml
+  type: custom
+  template: pub-listing.ejs
+  sort: "rank"
+  field-types:
+    rank: number
+  include:
+    selected: "yes"
+---
+
+::: {#hero}
+I am an atmospheric scientist and a Michael Hammer Fellow at Massachusetts Institute of Technology. My research interests focus on:
+
+- Where, when, and how air pollutants and greenhouse gases are emitted into the atmosphere
+- The impact of these emissions on atmospheric chemistry and the climate system
+- The variations in emissions and the underlying reasons for their occurrence
+
+I use observational data, physics-based models, and machine learning in my studies. Current research themes include the following:
+
+- Detection of point sources of air pollutants and greenhouse gases from space-based and aircraft observations
+- Development of efficient high-resolution inverse modelling of emissions
+:::
+
+## Recent work
+
+::::: {.feature}
+![](images/vlmr_overview.jpg){fig-alt="Satellites, aircraft and a mobile lab observing methane released from a pipeline"}
+
+:::: {}
+[[Coordinated satellite, aircraft, and ground-based observations of a large transient methane release](https://www.pnas.org/doi/10.1073/pnas.2603595123)]{.feature-title}
+
+*PNAS*, 2026
+
+[Preprint](https://eartharxiv.org/repository/view/11628/) · [MIT AeroAstro news](https://aeroastro.mit.edu/news-impact/coordinated-satellite-aircraft-and-ground-based-observations-of-a-large-transient-methane-release/)
+::::
+:::::
+
+## Selected publications
+
+::: {#selected}
+:::
+
+[^#^ Equal contribution.]{.muted} [All publications](publications/index.qmd)

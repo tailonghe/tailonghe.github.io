@@ -1,0 +1,54 @@
+/*-- scss:defaults --*/
+$primary: #1f4e79;
+$link-color: #1f5f99;
+$body-color: #24292f;
+
+/*-- scss:rules --*/
+a { text-decoration: none; }
+a:hover { text-decoration: underline; }
+.navbar { border-bottom: 1px solid #dee2e6; }
+.navbar-title { font-weight: 600; }
+#quarto-content { max-width: 1120px; margin-inline: auto; }
+h2 { border-bottom: 0; font-size: 1.45rem; margin-top: 2.5rem; }
+.muted { color: #5b6570; }
+
+.feature { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
+.feature img { width: 100%; }
+.feature p { margin-bottom: .6rem; }
+.feature-title { font-size: 1.15rem; font-weight: 600; line-height: 1.4; }
+
+.theme { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2.5rem; padding: 1.75rem 0; border-top: 1px solid #dee2e6; }
+.theme.text-only { grid-template-columns: minmax(0, 46rem); }
+.theme-text img { max-width: 480px; margin-top: .5rem; }
+.theme h2 { margin-top: 0; }
+.theme img { width: 100%; margin-bottom: 1rem; }
+.theme .tall img { display: block; max-width: 270px; margin-inline: auto; }
+
+.pub-item { display: grid; grid-template-columns: 3.5rem 1fr; gap: 0 1rem; padding: .95rem 0; border-top: 1px solid #e6e9ec; }
+.pub-year { color: #5b6570; font-variant-numeric: tabular-nums; }
+.pub-body p { margin: 0; line-height: 1.5; }
+.pub-title { font-weight: 600; }
+.pub-authors, .pub-extra { font-size: .93rem; color: #4a535c; }
+.pub-extra strong { color: #24292f; }
+.pub-extra strong a { font-weight: inherit; }
+.pub-authors strong { color: #24292f; }
+
+#under-review-in-preparation > h2 { margin-top: 1.25rem; }
+#under-review-in-preparation > ul > li { margin-bottom: .6rem; }
+#under-review-in-preparation > ul a { font-weight: 600; }
+
+/* Publications page: one heading per year, also after filtering by topic */
+.year-head { display: none; }
+.by-year .pub-item { grid-template-columns: 1fr; }
+.by-year .pub-year { display: none; }
+.by-year .year-head { display: block; font-size: 1.45rem; font-weight: 600; margin: 1.25rem 0 .75rem; }
+.by-year .pub-item { border-top: 0; }
+@for $y from 2015 through 2060 {
+  .by-year .y#{$y} + .y#{$y} { border-top: 1px solid #e6e9ec; }
+  .by-year .y#{$y} + .y#{$y} .year-head { display: none; }
+}
+
+@media (max-width: 767px) {
+  .feature, .theme { grid-template-columns: 1fr; gap: 1rem; }
+  .pub-item { grid-template-columns: 1fr; }
+}
